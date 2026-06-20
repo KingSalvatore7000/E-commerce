@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Local env files (containing secrets)
+.env
+.env.local
+
+# Build files
+dist/
+build/
+out/
+
+# System and logs
+.DS_Store
+*.log
